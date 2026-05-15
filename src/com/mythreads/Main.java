@@ -1,6 +1,7 @@
 /**
  *  Java program to create and start threads.
  */
+
 package com.mythreads;
 
 import java.util.Currency;
